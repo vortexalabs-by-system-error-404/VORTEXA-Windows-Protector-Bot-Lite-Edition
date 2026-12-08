@@ -88,7 +88,7 @@ $In_Count = Create-Input "Threat Countdown Timer (Seconds allowed to input corre
 $In_Path = Create-Input "Secret Intruder Vault Path (Where pictures hide):" 305 $ConfigPath
 
 $SetupDevLabel = New-Object System.Windows.Forms.Label
-$SetupDevLabel.Text = "Developed by Chithmiyuru Development Hub"
+$SetupDevLabel.Text = "Developed by CodeHorizon"
 $SetupDevLabel.Font = New-Object System.Drawing.Font("Segoe UI Variable Text Light", 11)
 $SetupDevLabel.ForeColor = [System.Drawing.Color]::FromArgb(110, 130, 160)
 $SetupDevLabel.Size = New-Object System.Drawing.Size(420, 25)
