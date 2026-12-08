@@ -2,7 +2,7 @@
            🔒 WINDOWS PROTECTOR BOT - OFFICIAL DOCUMENTATION
 ========================================================================
 
-Developed by : Chithmiyuru Development Hub
+Developed by : CodeHorizon
 Release Type : Full Premium Version (Ice Blue Transparent Edition)
 
 Windows Protector Bot is a powerful security software designed to protect 
