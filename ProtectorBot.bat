@@ -247,7 +247,7 @@ $Form.Controls.Add($Panel)
 $Form.Controls.Add($LblTimer)
 
 $DevLabel = New-Object System.Windows.Forms.Label
-$DevLabel.Text = "Developed by Chithmiyuru Development Hub"
+$DevLabel.Text = "Developed by CodeHorizon"
 $DevLabel.Font = New-Object System.Drawing.Font("Segoe UI Variable Text Light", 11)
 $DevLabel.ForeColor = [System.Drawing.Color]::FromArgb(110, 130, 160)
 $DevLabel.Size = New-Object System.Drawing.Size(500, 30)
